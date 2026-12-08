@@ -1,0 +1,44 @@
+---
+
+## Week 4: Predictive Modelling
+
+### Objective
+Predict future monthly recorded purchase amounts using Machine Learning.
+
+### Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Linear Regression
+
+### Methodology
+- Monthly purchase amount aggregation
+- Chronological 80/20 train-test split
+- Linear Regression model training
+- Model evaluation using MAE and RMSE
+- Three-month forecasting
+
+### Model Performance
+- MAE: 18,876.121
+- RMSE: 24,118.630
+- Trend Slope: 322.255 dataset units/month
+
+### Three-Month Forecast
+
+| Month | Predicted Amount |
+|---|---:|
+| November 2023 | 39,761.96 |
+| December 2023 | 40,084.22 |
+| January 2024 | 40,406.47 |
+
+### Project Files
+- Fashion_Retail_Week4_Predictive_Model.ipynb
+- Fashion_Retail_Week4_Predictive_Model_Report.docx
+- Fashion_Retail_Week4_Predictions.csv
+
+### Conclusion
+Developed a Linear Regression baseline model to forecast future monthly purchase amounts and evaluated its performance using MAE and RMSE.
+
+**Note:** Forecasts are estimates, not guaranteed future sales.
